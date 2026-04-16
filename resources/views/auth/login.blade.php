@@ -14,7 +14,7 @@
             <i class="bi bi-exclamation-circle me-2"></i>
             {{ $errors->first() }}
         </div>
-        
+
         @endif
         @if(session('success'))
             <div class="alert alert-success py-2 small">
@@ -30,7 +30,7 @@
                     <span class="input-group-text" style="border:1.5px solid #d5e3f5; border-right:0; background:#f0f7ff;">
                         <i class="bi bi-person" style="color:#2979d0;"></i>
                     </span>
-                    <input type="text" name="email" class="form-control" placeholder="Masukkan email" 
+                    <input type="text" name="email" class="form-control" placeholder="Masukkan email"
                            value="{{ old('email') }}" required
                            style="border-left:0;">
                 </div>

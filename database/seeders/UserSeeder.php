@@ -13,7 +13,7 @@ class UserSeeder extends Seeder
             ['email' => 'admin@sekolah.sch.id'],
             [
                 'name'     => 'Administrator',
-                'password' => Hash::make('admin123'),
+                'password' => Hash::make('sekolah123'),
                 'role'     => 'admin',
                 'nis'      => null,
                 'kelas'    => null,
@@ -25,7 +25,7 @@ class UserSeeder extends Seeder
             [
                 'name'     => 'Budi Santoso',
                 'password' => Hash::make('siswa123'),
-                'role'     => 'siswa',  // ganti dari 'student' ke 'siswa'
+                'role'     => 'siswa',
                 'nis'      => '2024001',
                 'kelas'    => 'XI RPL 1',
             ]
