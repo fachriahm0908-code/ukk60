@@ -5,7 +5,7 @@
 @section('content')
 <div class="auth-wrapper">
     <div class="auth-card">
-        <div class="auth-logo">🏫</div>
+            <img src="{{asset('img/logo.png')}}" alt="" width="40px; height:auto;">
         <h5 class="text-center fw-800 mb-1" style="font-weight:800; color:#0a2342;">Pengaduan Sarana Sekolah</h5>
         <p class="text-center text-muted mb-4" style="font-size:0.85rem;">Masuk untuk melaporkan dan mengelola pengaduan</p>
 

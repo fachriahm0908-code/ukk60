@@ -18,45 +18,6 @@
 </div>
 @endif
 
-<!-- Filter Bar -->
-<div class="card-modern p-3 mb-4">
-    <form action="{{ route('admin.pengaduan.index') }}" method="GET" class="row g-2 align-items-end">
-        <div class="col-md-3">
-            <label class="form-label mb-1">Status</label>
-            <select name="status" class="form-select form-select-sm">
-                <option value="">Semua Status</option>
-                <option value="menunggu" {{ request('status') == 'menunggu' ? 'selected' : '' }}>Menunggu</option>
-                <option value="diproses" {{ request('status') == 'diproses' ? 'selected' : '' }}>Diproses</option>
-                <option value="selesai"  {{ request('status') == 'selesai'  ? 'selected' : '' }}>Selesai</option>
-                <option value="ditolak"  {{ request('status') == 'ditolak'  ? 'selected' : '' }}>Ditolak</option>
-            </select>
-        </div>
-        <div class="col-md-2">
-            <label class="form-label mb-1">Prioritas</label>
-            <select name="prioritas" class="form-select form-select-sm">
-                <option value="">Semua</option>
-                <option value="tinggi" {{ request('prioritas') == 'tinggi' ? 'selected' : '' }}>Tinggi</option>
-                <option value="sedang" {{ request('prioritas') == 'sedang' ? 'selected' : '' }}>Sedang</option>
-                <option value="rendah" {{ request('prioritas') == 'rendah' ? 'selected' : '' }}>Rendah</option>
-            </select>
-        </div>
-        <div class="col-md-2">
-            <label class="form-label mb-1">Kategori</label>
-            <select name="kategori" class="form-select form-select-sm">
-                <option value="">Semua</option>
-                @foreach(['Ruang Kelas','Toilet','Perpustakaan','Lab Komputer','Lab IPA','Kantin','Lapangan','Aula','Listrik/Elektronik','Air/Plumbing','Lainnya'] as $kat)
-                <option value="{{ $kat }}" {{ request('kategori') == $kat ? 'selected' : '' }}>{{ $kat }}</option>
-                @endforeach
-            </select>
-        </div>
-        <div class="col-md-3">
-            <label class="form-label mb-1">Cari</label>
-            <input type="text" name="cari" class="form-control form-control-sm" 
-                   placeholder="Nama siswa / judul..." value="{{ request('cari') }}">
-        </div>
-    </form>
-</div>
-
 <!-- Table -->
 <div class="card-modern p-0 overflow-hidden">
     <div class="table-responsive">

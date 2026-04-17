@@ -32,7 +32,7 @@
 
                 <div class="mb-3">
                     <label class="form-label">Judul Pengaduan <span class="text-danger">*</span></label>
-                    <input type="text" name="judul" class="form-control" 
+                    <input type="text" name="judul" class="form-control"
                            placeholder="Contoh: Kursi kelas XI IPA 1 rusak parah"
                            value="{{ old('judul') }}" required maxlength="255">
                     <div class="form-text" style="font-size:0.75rem;">Berikan judul yang singkat dan deskriptif</div>
@@ -47,11 +47,9 @@
                             <option value="Toilet" {{ old('kategori') == 'Toilet' ? 'selected' : '' }}> Toilet</option>
                             <option value="Perpustakaan" {{ old('kategori') == 'Perpustakaan' ? 'selected' : '' }}> Perpustakaan</option>
                             <option value="Lab Komputer" {{ old('kategori') == 'Lab Komputer' ? 'selected' : '' }}> Lab Komputer</option>
-                            <option value="Lab IPA" {{ old('kategori') == 'Lab IPA' ? 'selected' : '' }}>Lab IPA</option>
                             <option value="Kantin" {{ old('kategori') == 'Kantin' ? 'selected' : '' }}>Kantin</option>
                             <option value="Lapangan" {{ old('kategori') == 'Lapangan' ? 'selected' : '' }}>Lapangan</option>
                             <option value="Aula" {{ old('kategori') == 'Aula' ? 'selected' : '' }}>Aula</option>
-                            <option value="Listrik/Elektronik" {{ old('kategori') == 'Listrik/Elektronik' ? 'selected' : '' }}>Listrik/Elektronik</option>
                             <option value="Lainnya" {{ old('kategori') == 'Lainnya' ? 'selected' : '' }}>Lainnya</option>
                         </select>
                     </div>

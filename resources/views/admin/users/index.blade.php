@@ -39,7 +39,7 @@
                             <div>
                                 <div class="fw-600" style="font-size:0.875rem;">{{ $user->name }}</div>
                                 @if($user->kelas)
-                                <div style="font-size:0.72rem; color:#3a5168;">{{ $user->kelas }}</div>
+                                <div style="font-size:0.72rem; color:#223c55;">{{ $user->kelas }}</div>
                                 @endif
                             </div>
                         </div>

@@ -17,7 +17,7 @@ class UserController extends Controller
     {
         $user = User::findOrFail($id);
 
-        if ($user->id === auth()->id()) {
+        if ($user->id === auth()->$id()) {
             return back()->with('error', 'Anda tidak dapat mengubah role diri sendiri.');
         }
 
